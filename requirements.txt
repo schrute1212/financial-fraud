@@ -1,0 +1,15 @@
+numpy
+
+pandas
+
+networkx
+
+scikit-learn
+
+torch
+
+torch-geometric 
+
+matplotlib
+
+flask

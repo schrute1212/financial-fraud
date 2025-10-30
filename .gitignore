@@ -1,0 +1,32 @@
+# Python compiled/cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment
+.env
+.venv/
+venv/
+env/
+ENV/
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Sensitive or Large files
+/static/*
+/models/*.pt
+/models/*.pkl
+
+# Example: Don't commit data except sample/test
+/data/*
+!data/sample_submission.csv
+!data/upload_test_template.csv
+!data/labeled_upload_test.csv
+
+# Flask server artifacts
+instance/
